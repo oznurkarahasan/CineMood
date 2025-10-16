@@ -123,3 +123,19 @@ Not: Bu uçlar doğrudan çağrılabilir PHP uçlarıdır. Girdi doğrulama, hat
 ## Lisans
 
 Bu proje eğitim ve demo amaçlıdır. Kullanılan veri setleri ve üçüncü parti API’ler ilgili lisanslarına tabidir.
+
+## Bazı Sayfalar
+
+Aşağıda `docs` klasöründen bazı ekran görüntüleri yer almaktadır:
+
+![Uygulama Görseli 1](docs/image.png)
+
+![Uygulama Görseli 2](docs/image2.png)
+
+![Uygulama Görseli 3](docs/image3.png)
+
+![Uygulama Görseli 4](docs/image4.png)
+
+![Uygulama Görseli 5](docs/image5.png)
+
+![Uygulama Görseli 6](docs/image6.png)
